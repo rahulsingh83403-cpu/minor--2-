@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZenNotes - Premium Note Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <header>
+      <div class="logo">
+        <span class="gradient-text">ZenNotes</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <div class="glass-card input-container">
+          <textarea id="note-input" placeholder="Write your thoughts here..."></textarea>
+          <div class="input-actions">
+            <span id="error-msg" class="error-msg">Please enter some text!</span>
+            <button id="add-note-btn" class="primary-btn">
+              <span>Add Note</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes-section">
+        <div id="notes-grid" class="notes-grid">
+          <!-- Notes will be injected here -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal">
+      <div class="modal-content glass-card">
+        <h2>Edit Note</h2>
+        <textarea id="edit-input"></textarea>
+        <div class="modal-actions">
+          <button id="cancel-edit" class="secondary-btn">Cancel</button>
+          <button id="save-edit" class="primary-btn">Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
